@@ -1,0 +1,12 @@
+# node_modules ko ignore karo
+node_modules/
+
+# env file (jisme secrets hote hain)
+.env
+
+# log files
+*.log
+
+# OS or editor related junk files
+.DS_Store
+.vscode/
